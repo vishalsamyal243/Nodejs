@@ -35,6 +35,9 @@ const fs = require('fs');
 //     else console.log(data);
 // })
 
+// http - protocol 
+// yahi protocol hai ya rule hai jiske follow kre bina aap internet pe na he kuch bhej skte ho, naa hi kuch mangwa skate ho
+
 const http = require("http");
 
 const server = http.createServer(function(req, res){
@@ -42,4 +45,8 @@ const server = http.createServer(function(req, res){
 })
 
 server.listen(3000);
+
+console.log("Hello World");
+
+
 
